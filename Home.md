@@ -43,5 +43,5 @@ Pre existing conditions, constraints and guidelines
 * Audio will stream using the native android player.
 * Youtube videos will open in the Youtube app.
 * Links to existing web pages will launch the android default web browser
-* ****No iOS version at this point
+* No iOS version at this point
 
