@@ -37,7 +37,7 @@ This notification will open the URL specified in the 'url' field
 curl \
   -H "Content-Type:application/json" \
   -H "Authorization:key=AIzaSyAfBvnry23IJJUJW5OQHrF4AaBgn78NYvc" \
-  -X POST -d '{ "data": { "message": "Alien ship lands!", "url": "http://www.districtofwonders.com" }, "to" : "/topics/fff" }' \
+  -X POST -d '{ "data": { "message": "Alien ship lands!", "url": "http://www.districtofwonders.com" }, "to" : "/topics/global" }' \
   https://gcm-http.googleapis.com/gcm/send
 </pre>
 
