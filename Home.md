@@ -1,3 +1,3 @@
 ## District of Wonders
 
-### Android app requirements -
+* [Android app requirements](https://github.com/liorsaar1/dow-android/wiki/Android-app-requirements)
