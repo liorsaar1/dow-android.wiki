@@ -3,3 +3,4 @@
 * [Android app requirements](https://github.com/liorsaar1/dow-android/wiki/Android-app-requirements)
 * Wireframes
 * Stories
+* [Generating notifications] (https://github.com/liorsaar1/dow-android/wiki/Notifications)
