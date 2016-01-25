@@ -31,6 +31,17 @@ curl \
 </pre>
 
 
+### Newsletter notification sample
+Currently, the newsletter is using the *global* topic, and not its own *newsletter* topic.  
+NOTE: The URL field must not be present.
+<pre>
+curl \
+  -H "Content-Type:application/json" \
+  -H "Authorization:key=AIzaSyAfBvnry23IJJUJW5OQHrF4AaBgn78NYvc" \
+  -X POST -d '{ "data": { "message": "January's newsletter is out!", }, "to" : "/topics/global" }' \
+  https://gcm-http.googleapis.com/gcm/send
+</pre>
+
 ### Global notification sample
 This notification will open the URL specified in the 'url' field
 <pre>
