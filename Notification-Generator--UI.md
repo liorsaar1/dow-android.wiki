@@ -14,5 +14,5 @@ As a DOW admin, I would like a notification work flow, to protect from costly er
     * HTTP response is displayed
     * Admin confirmation dialog requires the admin to manually confirm the broadcast.
 * Notification is sent to all subscribers
-** HTTP response is displayed
-** Notification record is logged to hard drive and emailed to admin(s)
+   * HTTP response is displayed
+   * Notification record is logged to hard drive and emailed to admin(s)
