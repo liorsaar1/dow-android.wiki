@@ -8,11 +8,11 @@ As a DOW admin, I would like a notification work flow, to protect from costly er
 
 ### Work Flow
 * Enter notification details
-** topic is selected from a drop down
-** text fields are cleaned from special characters
+    * topic is selected from a drop down
+    * text fields are cleaned from special characters
 * Notification is sent to admin(s) device(s) using the registration key in the 'to' field.
-** HTTP response is displayed
-** Admin confirmation dialog requires the admin to manually confirm the broadcast.
+    * HTTP response is displayed
+    * Admin confirmation dialog requires the admin to manually confirm the broadcast.
 * Notification is sent to all subscribers
 ** HTTP response is displayed
 ** Notification record is logged to hard drive and emailed to admin(s)
