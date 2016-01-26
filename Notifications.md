@@ -54,8 +54,8 @@ curl \
 
 ## Testing
 To test a notification before broadcasting it, use the admin's GCM registration token in the 'to' field.
-* the title will be 'Test Notification'
-* clicking the notification, will generate a short message 'Test Notification Received' 
+* the incoming notification title will be 'Test Notification' (since there is no topic)
+* clicking on the incoming the notification will generate a short message 'Test Notification Received' 
 <pre>
 curl \
   -H "Content-Type:application/json" \
