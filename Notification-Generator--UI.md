@@ -7,6 +7,9 @@ As a DOW admin, I would like a notification work flow, to protect from costly er
 * A server based work flow will address that by allowing the admin(s) to review the notification before it is sent
 
 ### Work Flow
+* Enter Admin details:
+    * API KEY
+    * Admin device registration key
 * Enter notification details
     * topic is selected from a drop down
     * text fields are cleaned from special characters
