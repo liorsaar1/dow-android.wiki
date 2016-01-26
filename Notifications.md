@@ -52,6 +52,16 @@ curl \
   https://gcm-http.googleapis.com/gcm/send
 </pre>
 
-
+## Testing
+To test a notification before broadcasting it, use the admin's GCM registration token in the 'to' field.
+* the title will be 'Test Notification'
+* clicking the notification, will generate a short message 'Test Notification Received' 
+<pre>
+curl \
+  -H "Content-Type:application/json" \
+  -H "Authorization:key=AIzaSyAfBvnry23IJJUJW5OQHrF4AaBgn78NYvc" \
+  -X POST -d '{ "data": { "message": "Alien ship lands!", "url": "http://www.districtofwonders.com" }, "to" : "$ADMIN_GCM_REG_TOKEN$" }' \
+  https://gcm-http.googleapis.com/gcm/send
+</pre>
 
 
